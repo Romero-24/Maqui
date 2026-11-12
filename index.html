@@ -179,6 +179,11 @@ nav.scrolled { background: rgba(245,245,240,0.97); box-shadow: 0 1px 0 var(--bor
 .nos-list li { display: flex; align-items: flex-start; gap: 16px; padding: 16px 0; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); line-height: 1.6; }
 .nos-list li:last-child { border-bottom: 1px solid var(--border); }
 .nos-num { font-family: "Bebas Neue", sans-serif; font-size: 28px; color: var(--green-light); line-height: 1; min-width: 32px; }
+.kosher-badge { display: flex; align-items: center; gap: 20px; margin-top: 32px; text-decoration: none; }
+.kosher-badge img { width: 88px; height: 88px; flex-shrink: 0; transition: transform 0.3s; }
+.kosher-badge:hover img { transform: scale(1.05); }
+.kosher-title { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; color: var(--green-dark); margin-bottom: 4px; }
+.kosher-text { font-size: 13px; color: var(--muted); line-height: 1.6; }
 
 /* GALERIA */
 #galeria { display: grid; grid-template-columns: 2fr 1fr 1fr; height: 440px; gap: 3px; }
@@ -486,6 +491,13 @@ footer { background: var(--black); border-top: 1px solid #1e1e1e; padding: 56px 
         <li><span class="nos-num">03</span> Precio accesible para todos los bolsillos</li>
         <li><span class="nos-num">04</span> Identidad 100% salvadoreña en cada botella</li>
       </ul>
+      <a class="kosher-badge" href="https://www.kpykosher.com" target="_blank" rel="noopener">
+        <img src="kosher-kpy.png" alt="Sello Kosher Certified KPY Parve — Kashrut Pi Yesharim" width="88" height="88" loading="lazy">
+        <div>
+          <div class="kosher-title">Certificación Kosher · Parve</div>
+          <div class="kosher-text">Avalada por Kashrut Pi Yesharim (KPY).</div>
+        </div>
+      </a>
     </div>
   </div>
 </section>
